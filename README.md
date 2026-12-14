@@ -6,9 +6,11 @@ A static GitHub Pages site for the IJCNN AI Innovations for Education workshops.
 
 `ijcnn27/index.html` is the dedicated IJCNN 2027 workshop publicity page. The homepage links to it and retains the complete 2024 and 2025 archive. The new page reuses the existing artwork and adds `assets/ijcnn27.css`; no build or external JavaScript dependencies are required.
 
+Both the homepage and the dedicated workshop page include an Invited Speakers section listing the confirmed guests Irwin King (The Chinese University of Hong Kong) and Guanliang Chen (Monash University).
+
 After deployment, the workshop URL is `https://wangzhuo2333.github.io/ai4education/ijcnn27/`.
 
-The six organizers, research topics, six-page full-paper format, and tentative four-hour program follow the supplied workshop proposal. Workshop acceptance and the official listing URL were confirmed by the organizer. Dates, room, speakers, and workshop-specific CMT track instructions remain to be announced. Do not copy main-conference or special-session deadlines into the workshop schedule without confirmation.
+The six organizers, research topics, six-page full-paper format, and tentative four-hour program follow the supplied workshop proposal. Workshop acceptance, the official listing URL, and the participation of invited speakers Irwin King and Guanliang Chen were confirmed by the organizer. Dates, room, talk titles, and workshop-specific CMT track instructions remain to be announced. Do not copy main-conference or special-session deadlines into the workshop schedule without confirmation.
 
 Official links:
 

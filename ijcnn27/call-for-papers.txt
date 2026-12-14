@@ -23,6 +23,11 @@ IJCNN 2027 Microsoft CMT: https://cmt3.research.microsoft.com/IJCNN2027/Submissi
 Official workshop listing: https://ijcnn.org/2027/authors/workshops
 Workshop website: https://wangzhuo2333.github.io/ai4education/ijcnn27/
 
+CONFIRMED INVITED SPEAKERS
+Irwin King, The Chinese University of Hong Kong, Hong Kong SAR, China
+Guanliang Chen, Monash University, Australia
+Talk titles and abstracts will be announced.
+
 ORGANIZERS
 Zenglin Xu, Fudan University / Shanghai Academy of AI for Science
 Zhuo Wang, Fudan University

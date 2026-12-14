@@ -44,6 +44,12 @@
 .program-table td { font-size: .9rem; color: #4d5c4b; }
 .program-table td:nth-child(2) { width: 13%; white-space: nowrap; }
 .organizer-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; padding: 0; margin: 2rem 0 0; list-style: none; }
+.speaker-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; padding: 0; margin: 2rem 0 0; list-style: none; }
+.speaker-card { display: flex; align-items: center; gap: 1.35rem; padding: 1.8rem; background: var(--paper); border: 1px solid #d1d9c9; border-radius: 10px; }
+.speaker-initials, .speaker-card > img { flex: 0 0 88px; width: 88px; height: 88px; border-radius: 50%; object-fit: cover; }
+.speaker-initials { display: grid; place-items: center; background: #dfe8cf; color: #465d22; font-size: 1.4rem; font-weight: 750; }
+.speaker-card h3 { font-size: 1.4rem; letter-spacing: -.025em; }
+.speaker-card p { margin-top: .55rem; font-size: .9rem; color: var(--muted); }
 .organizer-card { min-width: 0; padding: 1.45rem; border: 1px solid var(--line); background: white; border-radius: 10px; }
 .organizer-top { display: flex; align-items: flex-start; gap: .95rem; }
 .organizer-top > img, .organizer-top > .initials { width: 52px; height: 52px; flex: 0 0 52px; border-radius: 50%; object-fit: cover; }
@@ -66,6 +72,7 @@
   .organizer-card { padding: 1.25rem; }
 }
 @media (max-width: 800px) {
+  .speaker-grid { grid-template-columns: 1fr; }
   .overview-grid { grid-template-columns: 1fr; gap: 1.6rem; }
   .submission-grid { grid-template-columns: 1fr; gap: 2rem; }
   .topic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -73,6 +80,8 @@
   .contact-links { justify-content: start; }
 }
 @media (max-width: 660px) {
+  .speaker-card { padding: 1.3rem; gap: 1rem; }
+  .speaker-initials, .speaker-card > img { flex-basis: 64px; width: 64px; height: 64px; }
   .workshop-page .workshop-hero .hero-inner { min-height: unset; }
   .workshop-page .workshop-hero h1 { font-size: clamp(2.6rem, 10vw, 4rem); }
   .workshop-page .workshop-facts { grid-template-columns: 1fr; }
