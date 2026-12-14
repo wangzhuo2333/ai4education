@@ -1,0 +1,35 @@
+AI4EDU 2027 | IJCNN 2027 WORKSHOP
+AI Innovations for Education: Transforming Teaching and Learning through Cutting-Edge Technologies
+
+Cape Town, South Africa | Half-day workshop | Date to be announced
+
+ABOUT
+AI4EDU 2027 brings together researchers, educators, and EdTech practitioners to explore AI for teaching and learning. Building on the IJCNN workshops in 2024 and 2025, this edition emphasizes large language models, AI agents, multimodal educational resources, rigorous evaluation of learning outcomes, and trustworthy deployment.
+
+TOPICS
+- Generative AI and multimodal models for educational content and feedback
+- Intelligent tutoring, conversational agents, and personalized learning
+- Knowledge tracing, learner modeling, and learning analytics
+- Automated assessment, grading, and educational benchmarks
+- Human-AI collaboration, teacher support, and AI literacy
+- Responsible and inclusive AI: reliability, privacy, fairness, and accessibility
+
+SUBMISSION
+Full papers of up to 6 pages using the IJCNN 2027 paper template. Papers will undergo peer review. Accepted full papers will be published in the IJCNN 2027 proceedings, subject to conference publication requirements.
+Workshop-specific submission track instructions and deadlines will be announced on the workshop website.
+
+Official call for papers: https://ijcnn.org/2027/authors/call-for-papers
+IJCNN 2027 Microsoft CMT: https://cmt3.research.microsoft.com/IJCNN2027/Submission/Index
+Official workshop listing: https://ijcnn.org/2027/authors/workshops
+Workshop website: https://wangzhuo2333.github.io/ai4education/ijcnn27/
+
+ORGANIZERS
+Zenglin Xu, Fudan University / Shanghai Academy of AI for Science
+Zhuo Wang, Fudan University
+Petia Georgieva, University of Aveiro / IEETA
+Qingsong Wen, Squirrel Ai Learning
+Kai Qin, Swinburne University of Technology
+Danilo Mandic, Imperial College London
+
+CONTACT
+Zhuo Wang: 24110240090@m.fudan.edu

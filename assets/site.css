@@ -16,6 +16,7 @@ body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.65 v
 a { color: inherit; text-underline-offset: .22em; }
 a:hover { text-decoration-thickness: 2px; }
 a:focus-visible, summary:focus-visible { outline: 3px solid #718b32; outline-offset: 4px; }
+section[id], aside[id] { scroll-margin-top: 4.5rem; }
 img { display: block; max-width: 100%; }
 h1, h2, h3, h4, p { margin: 0; }
 h1, h2, h3, h4 { font-family: var(--display); line-height: 1.12; }
@@ -124,6 +125,8 @@ h1, h2, h3, h4 { font-family: var(--display); line-height: 1.12; }
   .brand-mark { display: none; }
   .topbar nav { gap: .8rem; }
   .topbar nav a { font-size: .75rem; }
+  .topbar { flex-wrap: wrap; padding-block: .85rem; }
+  .topbar nav { flex-wrap: wrap; gap: .8rem; }
   .hero-inner { display: flex; flex-direction: column; align-items: stretch; min-height: unset; }
   .hero-copy { padding: 2.9rem 0 0; }
   .hero h1 { font-size: clamp(2.75rem, 9.6vw, 4rem); }
@@ -138,4 +141,7 @@ h1, h2, h3, h4 { font-family: var(--display); line-height: 1.12; }
   .section-header, .related { display: grid; gap: .6rem; }
   .event-body { padding: 1.1rem; }
   .intro-inner { padding-block: 2.8rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }
