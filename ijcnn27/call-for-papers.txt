@@ -1,7 +1,7 @@
 AI4EDU 2027 | IJCNN 2027 WORKSHOP
 AI Innovations for Education: Transforming Teaching and Learning through Cutting-Edge Technologies
 
-Cape Town, South Africa | Half-day workshop | Date to be announced
+Cape Town, South Africa | Half-day workshop | Friday, June 18, 2027
 
 ABOUT
 AI4EDU 2027 brings together researchers, educators, and EdTech practitioners to explore AI for teaching and learning. Building on the IJCNN workshops in 2024 and 2025, this edition emphasizes large language models, AI agents, multimodal educational resources, rigorous evaluation of learning outcomes, and trustworthy deployment.
@@ -16,7 +16,13 @@ TOPICS
 
 SUBMISSION
 Full papers of up to 6 pages using the IJCNN 2027 paper template. Papers will undergo peer review. Accepted full papers will be published in the IJCNN 2027 proceedings, subject to conference publication requirements.
-Workshop-specific submission track instructions and deadlines will be announced on the workshop website.
+Workshop-specific submission track instructions will be announced on the workshop website.
+
+IMPORTANT DATES (IJCNN 2027 Proceedings)
+- Workshop paper deadline: January 31, 2027
+- Acceptance notification: March 15, 2027
+- Camera-ready & author registration deadline: April 12, 2027
+- Workshop date & room: Friday, June 18, 2027 (Room TBA)
 
 Official call for papers: https://ijcnn.org/2027/authors/call-for-papers
 IJCNN 2027 Microsoft CMT: https://cmt3.research.microsoft.com/IJCNN2027/Submission/Index
