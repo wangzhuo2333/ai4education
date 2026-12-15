@@ -46,11 +46,16 @@
 .organizer-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; padding: 0; margin: 2rem 0 0; list-style: none; }
 .speaker-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; padding: 0; margin: 2rem 0 0; list-style: none; }
 .speaker-card { display: flex; align-items: center; gap: 1.35rem; padding: 1.8rem; background: var(--paper); border: 1px solid #d1d9c9; border-radius: 10px; }
+.speaker-card > img { width: 72px; height: 72px; flex: 0 0 72px; border-radius: 50%; object-fit: cover; object-position: center 20%; }
 .speaker-card h3 { font-size: 1.4rem; letter-spacing: -.025em; }
 .speaker-card p { margin-top: .55rem; font-size: .9rem; color: var(--muted); }
 .organizer-card { min-width: 0; padding: 1.45rem; border: 1px solid var(--line); background: white; border-radius: 10px; }
 .organizer-top { display: flex; align-items: flex-start; gap: .95rem; }
-.organizer-top > img, .organizer-top > .initials { width: 52px; height: 52px; flex: 0 0 52px; border-radius: 50%; object-fit: cover; }
+.organizer-top > img, .organizer-top > .initials { width: 52px; height: 52px; flex: 0 0 52px; border-radius: 50%; object-fit: cover; object-position: center 20%; }
+.person-link { text-decoration: none; display: inline-flex; align-items: baseline; gap: .28rem; }
+.person-link span { font-size: .78em; color: var(--green); transition: transform .15s ease; }
+.person-link:hover { color: var(--green); text-decoration: underline; text-decoration-thickness: 1.5px; }
+.person-link:hover span { transform: translate(1px, -1px); }
 .organizer-top h3 { font-size: 1.05rem; letter-spacing: -.02em; margin-top: .15rem; }
 .organizer-top p { color: #536174; font-size: .82rem; line-height: 1.5; margin-top: .4rem; overflow-wrap: anywhere; }
 .organizer-top p span { color: #677369; }
