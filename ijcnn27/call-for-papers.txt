@@ -15,16 +15,17 @@ TOPICS
 - Responsible and inclusive AI: reliability, privacy, fairness, and accessibility
 
 SUBMISSION
-Full papers of up to 6 pages using the IJCNN 2027 paper template. Papers will undergo peer review. Accepted full papers will be published in the IJCNN 2027 proceedings, subject to conference publication requirements.
+Full papers of up to 6 pages using the IJCNN 2027 paper template. Papers will undergo peer review. Accepted full papers will be published in the IJCNN 2027 proceedings on the IEEE Xplore Digital Library, subject to conference publication requirements.
 Workshop-specific submission track instructions will be announced on the workshop website.
 
 IMPORTANT DATES (IJCNN 2027 Proceedings)
-- Workshop paper deadline: January 31, 2027
+- Workshop paper deadline: January 31, 2027 (AoE)
 - Acceptance notification: March 15, 2027
 - Camera-ready & author registration deadline: April 12, 2027
 - Workshop date & room: Friday, June 18, 2027 (Room TBA)
 
 Official call for papers: https://ijcnn.org/2027/authors/call-for-papers
+Official call for workshops: https://ijcnn.org/2027/authors/call-for-workshops
 IJCNN 2027 Microsoft CMT: https://cmt3.research.microsoft.com/IJCNN2027/Submission/Index
 Official workshop listing: https://ijcnn.org/2027/authors/workshops
 Workshop website: https://wangzhuo2333.github.io/ai4education/ijcnn27/
@@ -43,4 +44,4 @@ Kai Qin, Swinburne University of Technology
 Danilo Mandic, Imperial College London
 
 CONTACT
-Zhuo Wang: 24110240090@m.fudan.edu
+Zhuo Wang: 24110240090@m.fudan.edu.cn
